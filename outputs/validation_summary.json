@@ -1,0 +1,130 @@
+[
+  {
+    "model": "equipment_median_rpm",
+    "rows": "all",
+    "MAE": 229.04,
+    "RMSE": 665.55,
+    "MAPE_%": 10.29,
+    "MedianAPE_%": 6.86
+  },
+  {
+    "model": "equipment_median_rpm",
+    "rows": "clean labels",
+    "MAE": 178.19,
+    "RMSE": 265.25,
+    "MAPE_%": 8.08,
+    "MedianAPE_%": 6.74
+  },
+  {
+    "model": "final_blend_gbm_ridge",
+    "rows": "all",
+    "MAE": 97.55,
+    "RMSE": 622.5,
+    "MAPE_%": 4.22,
+    "MedianAPE_%": 1.6
+  },
+  {
+    "model": "final_blend_gbm_ridge",
+    "rows": "clean labels",
+    "MAE": 44.83,
+    "RMSE": 72.38,
+    "MAPE_%": 1.9,
+    "MedianAPE_%": 1.58
+  },
+  {
+    "model": "gbm_only",
+    "rows": "all",
+    "MAE": 99.02,
+    "RMSE": 622.61,
+    "MAPE_%": 4.29,
+    "MedianAPE_%": 1.66
+  },
+  {
+    "model": "gbm_only",
+    "rows": "clean labels",
+    "MAE": 46.32,
+    "RMSE": 74.04,
+    "MAPE_%": 1.96,
+    "MedianAPE_%": 1.63
+  },
+  {
+    "model": "gbm_plus_market_index",
+    "rows": "all",
+    "MAE": 143.04,
+    "RMSE": 636.51,
+    "MAPE_%": 6.05,
+    "MedianAPE_%": 3.62
+  },
+  {
+    "model": "gbm_plus_market_index",
+    "rows": "clean labels",
+    "MAE": 90.91,
+    "RMSE": 123.84,
+    "MAPE_%": 3.82,
+    "MedianAPE_%": 3.58
+  },
+  {
+    "model": "gbm_plus_market_index_quote_signal",
+    "rows": "all",
+    "MAE": 129.3,
+    "RMSE": 630.41,
+    "MAPE_%": 5.78,
+    "MedianAPE_%": 2.58
+  },
+  {
+    "model": "gbm_plus_market_index_quote_signal",
+    "rows": "clean labels",
+    "MAE": 77.09,
+    "RMSE": 114.4,
+    "MAPE_%": 3.55,
+    "MedianAPE_%": 2.54
+  },
+  {
+    "model": "lane_median_rpm",
+    "rows": "all",
+    "MAE": 146.26,
+    "RMSE": 636.94,
+    "MAPE_%": 6.29,
+    "MedianAPE_%": 3.28
+  },
+  {
+    "model": "lane_median_rpm",
+    "rows": "clean labels",
+    "MAE": 94.18,
+    "RMSE": 148.18,
+    "MAPE_%": 4.0,
+    "MedianAPE_%": 3.23
+  },
+  {
+    "model": "quote_signal_x_distance",
+    "rows": "all",
+    "MAE": 269.66,
+    "RMSE": 709.69,
+    "MAPE_%": 12.91,
+    "MedianAPE_%": 5.71
+  },
+  {
+    "model": "quote_signal_x_distance",
+    "rows": "clean labels",
+    "MAE": 219.5,
+    "RMSE": 353.29,
+    "MAPE_%": 10.85,
+    "MedianAPE_%": 5.58
+  },
+  {
+    "model": "ridge_only",
+    "rows": "all",
+    "MAE": 99.28,
+    "RMSE": 622.9,
+    "MAPE_%": 4.29,
+    "MedianAPE_%": 1.66
+  },
+  {
+    "model": "ridge_only",
+    "rows": "clean labels",
+    "MAE": 46.59,
+    "RMSE": 75.12,
+    "MAPE_%": 1.96,
+    "MedianAPE_%": 1.64
+  }
+]
